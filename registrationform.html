@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="netflix-container">
+    <form class="netflix-form">
+        <h1>Create Account</h1>
+        <p>Join Netflix today</p>
+
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter full name" required>
+
+        <label>Mobile Number</label>
+        <input type="number" placeholder="Enter mobile number" required>
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter email address" required>
+
+        <label>Age</label>
+        <input type="range" min="15" max="60">
+
+        <label>Gender</label>
+        <div class="gender">
+            <input type="radio" name="gender" id="male">
+            <label for="male">Male</label>
+
+            <input type="radio" name="gender" id="female">
+            <label for="female">Female</label>
+        </div>
+
+        <label>Country</label>
+        <input type="text" placeholder="Enter your country">
+
+        <input type="submit" value="Register">
+    </form>
+</div>
+
+</body>
+</html>
